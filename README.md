@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good evening, I'm AimeeHays180
 
-<!--
-**AimeeHays180/AimeeHays180** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst · Getting better at SQL
 
-Here are some ideas to get you started:
+Curiosity-driven developer. Ruby 🌊 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Quick intro:** Data analyst · Julia.
+
+**When I'm not coding:** Never far from cycling. Trying to keep the plants alive.
+
+**Daily drivers:** C#, Zig, Kotlin, Elixir, Bash, Python, Go & Rust, HTML & CSS
+
+**What I'm up to:** Building a Rust rewrite of something; Learning Ruby and Bash.
+
+**Languages:** Native Czech, conversational Dutch
